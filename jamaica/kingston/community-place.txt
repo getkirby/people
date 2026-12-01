@@ -1,0 +1,9 @@
+Name: Kingston
+
+----
+
+Latitude: 18.017589
+
+----
+
+Longitude: -76.80273
