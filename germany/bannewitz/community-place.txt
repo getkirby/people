@@ -1,0 +1,9 @@
+Name: Bannewitz
+
+----
+
+Latitude: 50.994038
+
+----
+
+Longitude: 13.722291
