@@ -3,3 +3,7 @@ Name: Thailand
 ----
 
 Flag: 🇹🇭
+
+----
+
+Uuid: dv2x8k3wstnzah7b

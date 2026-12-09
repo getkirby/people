@@ -3,3 +3,7 @@ Name: Croatia
 ----
 
 Flag: 🇭🇷
+
+----
+
+Uuid: emlzrdf3svfnx3bg

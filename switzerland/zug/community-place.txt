@@ -7,3 +7,7 @@ Latitude: 47.16799
 ----
 
 Longitude: 8.517365
+
+----
+
+Uuid: nevon4y2b7kvxici

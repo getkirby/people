@@ -3,3 +3,7 @@ Name: Switzerland
 ----
 
 Flag: 🇨🇭
+
+----
+
+Uuid: t6sc1bkq0ssdxanv

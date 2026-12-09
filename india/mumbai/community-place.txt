@@ -7,3 +7,7 @@ Latitude: 19.07599
 ----
 
 Longitude: 72.877393
+
+----
+
+Uuid: 722ddf7st1z5vime

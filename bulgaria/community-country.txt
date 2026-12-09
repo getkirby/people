@@ -3,3 +3,7 @@ Name: Bulgaria
 ----
 
 Flag: 🇧🇬
+
+----
+
+Uuid: oxo0h8vq7zkocilq

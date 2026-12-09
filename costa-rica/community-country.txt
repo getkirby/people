@@ -3,3 +3,7 @@ Name: Costa Rica
 ----
 
 Flag: 🇨🇷
+
+----
+
+Uuid: wiqciwhxngysgkuj

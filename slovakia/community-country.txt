@@ -3,3 +3,7 @@ Name: Slovakia
 ----
 
 Flag: 🇸🇰
+
+----
+
+Uuid: sxxpzeobc5wx69hf

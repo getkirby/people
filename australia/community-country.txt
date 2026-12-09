@@ -3,3 +3,7 @@ Name: Australia
 ----
 
 Flag: 🇦🇺
+
+----
+
+Uuid: w4qgfzd5nqyd2vzg

@@ -7,3 +7,7 @@ Latitude: 55.860982
 ----
 
 Longitude: -4.248879
+
+----
+
+Uuid: gckhveh7uyswanea

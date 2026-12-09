@@ -7,3 +7,7 @@ Latitude: 42.697863
 ----
 
 Longitude: 23.322179
+
+----
+
+Uuid: evu3zvi2druy2wj0

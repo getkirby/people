@@ -3,3 +3,7 @@ Name: Senegal
 ----
 
 Flag: 🇸🇳
+
+----
+
+Uuid: tchulecoqcw0yaeh

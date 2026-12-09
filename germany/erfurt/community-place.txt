@@ -7,3 +7,7 @@ Latitude: 50.97802
 ----
 
 Longitude: 11.028323
+
+----
+
+Uuid: wc5ytykkeshop11d

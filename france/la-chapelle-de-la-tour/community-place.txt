@@ -7,3 +7,7 @@ Latitude: 45.585059
 ----
 
 Longitude: 5.465134
+
+----
+
+Uuid: rollvw0nxxbaghtn

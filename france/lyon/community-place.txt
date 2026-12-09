@@ -7,3 +7,7 @@ Latitude: 45.757814
 ----
 
 Longitude: 4.832011
+
+----
+
+Uuid: r2in2azylhasckea

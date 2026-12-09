@@ -3,3 +3,7 @@ Name: France
 ----
 
 Flag: 🇫🇷
+
+----
+
+Uuid: kapw0z79uofyifos

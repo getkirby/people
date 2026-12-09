@@ -3,3 +3,7 @@ Name: Portugal
 ----
 
 Flag: 🇵🇹
+
+----
+
+Uuid: 5hijplskdrjp1rwb

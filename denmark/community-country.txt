@@ -3,3 +3,7 @@ Name: Denmark
 ----
 
 Flag: 🇩🇰
+
+----
+
+Uuid: 8wtvlmnp8xlkfag6

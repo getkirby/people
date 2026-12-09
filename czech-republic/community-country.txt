@@ -3,3 +3,7 @@ Name: Czech Republic
 ----
 
 Flag: 🇨🇿
+
+----
+
+Uuid: 7nxb2nvy70bi8fer

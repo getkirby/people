@@ -7,3 +7,7 @@ Latitude: 47.052019
 ----
 
 Longitude: 8.303831
+
+----
+
+Uuid: uryfxqdlxcf6e2by

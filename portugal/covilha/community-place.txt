@@ -7,3 +7,7 @@ Latitude: 40.280566
 ----
 
 Longitude: -7.504321
+
+----
+
+Uuid: ggrekbllopwymbe3

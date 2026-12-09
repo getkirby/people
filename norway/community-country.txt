@@ -3,3 +3,7 @@ Name: Norway
 ----
 
 Flag: 🇳🇴
+
+----
+
+Uuid: qipjisbg5wvwikxv

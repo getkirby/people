@@ -3,3 +3,7 @@ Name: New Zealand
 ----
 
 Flag: 🇳🇿
+
+----
+
+Uuid: z9urgfdiyyogahwm

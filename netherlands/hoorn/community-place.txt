@@ -7,3 +7,7 @@ Latitude: 52.653272
 ----
 
 Longitude: 5.07358
+
+----
+
+Uuid: mspwm9cgce6c0u59

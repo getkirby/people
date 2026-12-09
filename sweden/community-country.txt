@@ -3,3 +3,7 @@ Name: Sweden
 ----
 
 Flag: 🇸🇪
+
+----
+
+Uuid: usoj939y4osyrgga

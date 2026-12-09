@@ -3,3 +3,7 @@ Name: Finland
 ----
 
 Flag: 🇫🇮
+
+----
+
+Uuid: ad7x8cquev035joi

@@ -7,3 +7,7 @@ Latitude: -34.924446
 ----
 
 Longitude: 138.59955
+
+----
+
+Uuid: gcudzhiftrokltgb

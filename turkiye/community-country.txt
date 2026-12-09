@@ -3,3 +3,7 @@ Name: Türkiye
 ----
 
 Flag: 🇹🇷
+
+----
+
+Uuid: 7urnp2mkycbph1ms
