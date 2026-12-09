@@ -6,6 +6,13 @@ Organisation:
 
 ----
 
+Partner:
+
+profile: andreas-nymark
+certified: false
+
+----
+
 Forum: 
 
 ----

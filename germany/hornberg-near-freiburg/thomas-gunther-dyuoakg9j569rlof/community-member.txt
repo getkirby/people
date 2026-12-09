@@ -6,6 +6,13 @@ Organisation: Medienbäcker
 
 ----
 
+Partner:
+
+profile: thomas-guenther
+certified: true
+
+----
+
 Forum: thguenther
 
 ----

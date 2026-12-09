@@ -6,6 +6,13 @@ Organisation: Studio Dave Spengeler
 
 ----
 
+Partner:
+
+profile: dave-spengeler
+certified: false
+
+----
+
 Forum: 
 
 ----

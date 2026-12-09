@@ -6,6 +6,13 @@ Organisation: bold & friendly | Designbüro Für Branding Und Digitales
 
 ----
 
+Partner:
+
+profile: bold-friendly
+certified: false
+
+----
+
 Forum: 
 
 ----

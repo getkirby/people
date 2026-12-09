@@ -6,6 +6,13 @@ Organisation: Estd
 
 ----
 
+Partner:
+
+profile: estd
+certified: true
+
+----
+
 Added: 2024-03-08
 
 ----

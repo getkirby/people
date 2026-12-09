@@ -6,6 +6,13 @@ Organisation: Headbase it solution
 
 ----
 
+Partner:
+
+profile: shiva
+certified: false
+
+----
+
 Forum: 
 
 ----

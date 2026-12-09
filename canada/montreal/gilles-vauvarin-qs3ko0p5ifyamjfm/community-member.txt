@@ -6,6 +6,13 @@ Organisation: Pixenjoy
 
 ----
 
+Partner:
+
+profile: pixenjoy-gilles-vauvarin
+certified: false
+
+----
+
 Discord: gillesvauvarin
 
 ----

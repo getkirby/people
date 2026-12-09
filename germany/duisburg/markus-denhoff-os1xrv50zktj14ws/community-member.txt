@@ -6,6 +6,13 @@ Organisation: reinorange GmbH
 
 ----
 
+Partner:
+
+profile: reinorange-gmbh
+certified: true
+
+----
+
 Forum: mactux
 
 ----

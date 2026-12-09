@@ -2,6 +2,13 @@ Name: Felix Niklas
 
 ----
 
+Partner:
+
+profile: felix-niklas
+certified: false
+
+----
+
 Github: mrflix
 
 ----

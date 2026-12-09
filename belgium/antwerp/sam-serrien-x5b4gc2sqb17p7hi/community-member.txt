@@ -6,6 +6,13 @@ Organisation: GeNx
 
 ----
 
+Partner:
+
+profile: genx
+certified: true
+
+----
+
 Discord: samzzi
 
 ----

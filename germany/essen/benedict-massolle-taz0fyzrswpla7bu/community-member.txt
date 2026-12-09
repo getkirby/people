@@ -6,6 +6,13 @@ Organisation: Present Progressive
 
 ----
 
+Partner:
+
+profile: present-progressive
+certified: true
+
+----
+
 Forum: benzin
 
 ----

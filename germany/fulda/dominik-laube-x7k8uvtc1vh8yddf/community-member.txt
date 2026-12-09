@@ -6,6 +6,13 @@ Organisation:
 
 ----
 
+Partner:
+
+profile: dominiklaube
+certified: false
+
+----
+
 Forum: dominiklaube
 
 ----

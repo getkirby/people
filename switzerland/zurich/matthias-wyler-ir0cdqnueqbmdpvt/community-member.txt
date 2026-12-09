@@ -6,6 +6,13 @@ Organisation: Studio Matthias Wyler
 
 ----
 
+Partner:
+
+profile: matthias-wyler
+certified: true
+
+----
+
 Forum: matthiaswyler
 
 ----

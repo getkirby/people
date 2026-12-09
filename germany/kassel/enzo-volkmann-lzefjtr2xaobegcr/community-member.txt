@@ -6,6 +6,13 @@ Organisation: volkmann design code
 
 ----
 
+Partner:
+
+profile: enzo-volkmann
+certified: true
+
+----
+
 Discord: enzovolkmann_56171
 
 ----

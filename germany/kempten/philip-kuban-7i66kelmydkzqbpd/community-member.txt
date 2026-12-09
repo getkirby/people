@@ -6,6 +6,13 @@ Organisation: visionbites GmbH
 
 ----
 
+Partner:
+
+profile: visionbites
+certified: true
+
+----
+
 Forum: 
 
 ----

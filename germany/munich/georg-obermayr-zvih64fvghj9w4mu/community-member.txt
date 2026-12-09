@@ -6,6 +6,13 @@ Organisation: schalk&friends
 
 ----
 
+Partner:
+
+profile: schalk-friends
+certified: false
+
+----
+
 Forum: georgobermayr
 
 ----

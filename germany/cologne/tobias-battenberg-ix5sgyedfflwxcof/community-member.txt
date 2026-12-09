@@ -6,6 +6,13 @@ Organisation: BÜRO BATTENBERG
 
 ----
 
+Partner:
+
+profile: buerobattenberg
+certified: false
+
+----
+
 Forum: mountbatt
 
 ----

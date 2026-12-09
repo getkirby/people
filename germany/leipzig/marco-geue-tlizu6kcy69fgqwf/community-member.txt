@@ -16,6 +16,13 @@ Mastodon: @siteklick@social.tchncs.de
 
 Organisation: siteKlick
 
+----
+
+Partner:
+
+profile: siteklick
+certified: false
+
 
 ----
 

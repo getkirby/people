@@ -6,6 +6,13 @@ Organisation: lukaskleinschmidt
 
 ----
 
+Partner:
+
+profile: lukas-kleinschmidt
+certified: true
+
+----
+
 Forum: lukaskleinschmidt
 
 ----

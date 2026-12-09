@@ -6,6 +6,13 @@ Organisation:
 
 ----
 
+Partner:
+
+profile: arno-schlipf
+certified: true
+
+----
+
 Forum: arnoson
 
 ----

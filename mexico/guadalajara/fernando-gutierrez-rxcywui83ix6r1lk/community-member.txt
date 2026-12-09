@@ -6,6 +6,13 @@ Organisation: Bee business
 
 ----
 
+Partner:
+
+profile: beebmx
+certified: false
+
+----
+
 Forum: beebmx
 
 ----

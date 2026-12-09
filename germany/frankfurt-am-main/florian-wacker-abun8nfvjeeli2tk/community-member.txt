@@ -6,6 +6,13 @@ Organisation:
 
 ----
 
+Partner:
+
+profile: florian-wacker
+certified: false
+
+----
+
 Forum: fwacker
 
 ----

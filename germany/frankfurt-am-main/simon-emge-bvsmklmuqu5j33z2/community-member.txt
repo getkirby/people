@@ -6,6 +6,13 @@ Organisation: Emge Office
 
 ----
 
+Partner:
+
+profile: simon-emge
+certified: false
+
+----
+
 Forum: 
 
 ----

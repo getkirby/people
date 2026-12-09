@@ -6,6 +6,13 @@ Organisation: AuCourant Cyberspace
 
 ----
 
+Partner:
+
+profile: sarthak-gupta
+certified: true
+
+----
+
 Discord: aucourantcyberspace
 
 

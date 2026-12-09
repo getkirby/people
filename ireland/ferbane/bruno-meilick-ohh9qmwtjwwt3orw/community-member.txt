@@ -6,6 +6,13 @@ Organisation:
 
 ----
 
+Partner:
+
+profile: bruno-meilick
+certified: true
+
+----
+
 Forum: bnomei
 
 ----

@@ -6,6 +6,13 @@ Organisation: Pikselkraft
 
 ----
 
+Partner:
+
+profile: pikselkraft
+certified: false
+
+----
+
 Forum: pikselkraft
 
 ----

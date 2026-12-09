@@ -6,6 +6,13 @@ Organisation: Estd
 
 ----
 
+Partner:
+
+profile: estd
+certified: true
+
+----
+
 Forum: veryrobert
 
 ----

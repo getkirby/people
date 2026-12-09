@@ -6,6 +6,13 @@ Organisation: studio~humm
 
 ----
 
+Partner:
+
+profile: studio-humm
+certified: false
+
+----
+
 Forum: jamiehunter
 
 ----

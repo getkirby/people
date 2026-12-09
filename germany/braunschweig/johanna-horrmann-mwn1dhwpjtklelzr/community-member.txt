@@ -6,6 +6,13 @@ Organisation: hana+nils · Büro für Gestaltung
 
 ----
 
+Partner:
+
+profile: hananils
+certified: false
+
+----
+
 Forum: johannahoerrmann
 
 ----

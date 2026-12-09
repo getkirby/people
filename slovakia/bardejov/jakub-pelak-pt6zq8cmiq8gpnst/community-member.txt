@@ -6,6 +6,13 @@ Organisation:
 
 ----
 
+Partner:
+
+profile: jakubpelak
+certified: false
+
+----
+
 Forum: lemmon
 
 ----

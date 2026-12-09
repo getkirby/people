@@ -6,6 +6,13 @@ Organisation:
 
 ----
 
+Partner:
+
+profile: gilbertnigg
+certified: false
+
+----
+
 Forum: Gilles
 
 ----

@@ -2,6 +2,13 @@ Name: Jonas Rebmann
 
 ----
 
+Partner:
+
+profile: jonas-rebmann
+certified: false
+
+----
+
 Discord: jonas_rebmann
 
 ----
