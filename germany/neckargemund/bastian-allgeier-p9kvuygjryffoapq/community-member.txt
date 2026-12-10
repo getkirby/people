@@ -6,6 +6,10 @@ Organisation: Kirby core team
 
 ----
 
+Website: https://bastianallgeier.com
+
+----
+
 Forum: bastianallgeier
 
 ----
