@@ -1,0 +1,9 @@
+Name: Fort Wayne, IN
+
+----
+
+Latitude: 41.080496
+
+----
+
+Longitude: -85.138361
